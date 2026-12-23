@@ -1,0 +1,92 @@
+[
+  {
+    "id": "repo_01",
+    "name": "httpx",
+    "url": "https://github.com/encode/httpx",
+    "description": "Fully featured HTTP client for Python with async support"
+  },
+  {
+    "id": "repo_02",
+    "name": "humanize",
+    "url": "https://github.com/jmoiron/humanize",
+    "description": "Python humanize functions for converting values to human-readable strings"
+  },
+  {
+    "id": "repo_03",
+    "name": "python-dotenv",
+    "url": "https://github.com/theskumar/python-dotenv",
+    "description": "Reads key-value pairs from .env file and sets them as environment variables"
+  },
+  {
+    "id": "repo_04",
+    "name": "click",
+    "url": "https://github.com/pallets/click",
+    "description": "Python composable command-line interface toolkit"
+  },
+  {
+    "id": "repo_05",
+    "name": "tqdm",
+    "url": "https://github.com/tqdm/tqdm",
+    "description": "Fast extensible progress bar for Python and CLI"
+  },
+  {
+    "id": "repo_06",
+    "name": "pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "description": "Data validation using Python type annotations"
+  },
+  {
+    "id": "repo_07",
+    "name": "rich",
+    "url": "https://github.com/Textualize/rich",
+    "description": "Rich text and beautiful formatting in the terminal"
+  },
+  {
+    "id": "repo_08",
+    "name": "loguru",
+    "url": "https://github.com/Delgan/loguru",
+    "description": "Python logging made stupidly simple"
+  },
+  {
+    "id": "repo_09",
+    "name": "typer",
+    "url": "https://github.com/fastapi/typer",
+    "description": "Build CLI applications with type hints"
+  },
+  {
+    "id": "repo_10",
+    "name": "python-slugify",
+    "url": "https://github.com/un33k/python-slugify",
+    "description": "Returns unicode slugs for text strings"
+  },
+  {
+    "id": "repo_11",
+    "name": "arrow",
+    "url": "https://github.com/arrow-py/arrow",
+    "description": "Better dates and times for Python"
+  },
+  {
+    "id": "repo_12",
+    "name": "python-fire",
+    "url": "https://github.com/google/python-fire",
+    "description": "Library for automatically generating CLIs from Python objects"
+  },
+  {
+    "id": "repo_13",
+    "name": "schedule",
+    "url": "https://github.com/dbader/schedule",
+    "description": "Python job scheduling for humans"
+  },
+  {
+    "id": "repo_14",
+    "name": "boltons",
+    "url": "https://github.com/mahmoud/boltons",
+    "description": "Extended set of useful Python utilities and data structures"
+  },
+  {
+    "id": "repo_15",
+    "name": "result",
+    "url": "https://github.com/rustedpy/result",
+    "description": "Rust-like Result type for Python error handling"
+  }
+]
